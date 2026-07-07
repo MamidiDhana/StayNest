@@ -1,0 +1,43 @@
+.sb { background:var(--bg-1); border-radius:var(--radius-2xl); box-shadow:var(--shadow-xl); overflow:hidden; border:1px solid var(--border); }
+
+.sb__tabs { display:flex; border-bottom:1px solid var(--border); background:var(--bg-2); }
+.sb__tab {
+  flex:1; padding:.875rem 1rem; background:transparent; border:none;
+  font-size:.875rem; font-weight:600; color:var(--text-2); cursor:pointer;
+  transition:var(--transition); border-bottom:3px solid transparent; margin-bottom:-1px;
+}
+.sb__tab:hover { color:var(--primary); background:var(--bg-1); }
+.sb__tab--active { color:var(--primary); background:var(--bg-1); border-bottom-color:var(--primary); }
+
+.sb__form {
+  display:flex; align-items:stretch; padding:.5rem;
+}
+.sb__field {
+  flex:1; min-width:130px; display:flex; flex-direction:column;
+  padding:.75rem 1rem; border-radius:var(--radius-lg); cursor:pointer; transition:var(--transition);
+}
+.sb__field--sm { flex:.55; min-width:90px; }
+.sb__field:hover { background:var(--bg-2); }
+.sb__label {
+  font-size:.7rem; font-weight:700; color:var(--text-1);
+  text-transform:uppercase; letter-spacing:.06em; margin-bottom:.25rem; pointer-events:none;
+}
+.sb__input {
+  border:none; background:transparent; font-size:1rem; font-weight:500;
+  color:var(--text-1); padding:0; outline:none; box-shadow:none; width:100%;
+}
+.sb__input::placeholder { color:var(--text-3); font-weight:400; }
+.sb__sep { width:1px; background:var(--border); align-self:stretch; margin:.75rem 0; flex-shrink:0; }
+.sb__btn { flex-shrink:0; margin:.5rem; border-radius:var(--radius-xl) !important; padding:0 2rem !important; align-self:stretch; font-size:.95rem !important; }
+
+@media(max-width:880px) {
+  .sb__form { flex-wrap:wrap; }
+  .sb__sep { display:none; }
+  .sb__field { flex:1 1 calc(50% - 1rem); border-bottom:1px solid var(--border); border-radius:var(--radius-md); }
+  .sb__field--sm { flex:1 1 calc(50% - 1rem); }
+  .sb__btn { flex:1 1 100%; margin:.5rem; padding:1rem !important; }
+}
+@media(max-width:480px) {
+  .sb__field, .sb__field--sm { flex:1 1 100%; }
+  .sb__tab { font-size:.75rem; padding:.75rem .5rem; }
+}

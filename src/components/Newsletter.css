@@ -1,0 +1,51 @@
+.nl {
+  background:linear-gradient(135deg,#0a1628 0%,#0d2b5e 50%,#1a3f8f 100%);
+  padding:5rem 0; margin:4rem 0;
+}
+.nl__inner {
+  display:grid; grid-template-columns:1.2fr 1fr; gap:4rem; align-items:center;
+}
+.nl__text { color:#fff; }
+.nl__tag {
+  display:inline-block; background:rgba(255,255,255,.12); color:rgba(255,255,255,.9);
+  padding:.35rem 1rem; border-radius:var(--radius-full); font-size:.78rem;
+  font-weight:700; letter-spacing:.04em; margin-bottom:1rem;
+  border:1px solid rgba(255,255,255,.18);
+}
+.nl__text h2 { color:#fff; font-size:2rem; margin-bottom:.75rem; }
+.nl__text p  { color:rgba(255,255,255,.8); font-size:1rem; line-height:1.65; margin-bottom:1.5rem; }
+.nl__perks { list-style:none; display:flex; flex-direction:column; gap:.6rem; }
+.nl__perks li { font-size:.9rem; color:rgba(255,255,255,.85); font-weight:500; }
+
+/* Form card */
+.nl__form-wrap { background:rgba(255,255,255,.06); backdrop-filter:blur(12px); border:1px solid rgba(255,255,255,.15); border-radius:var(--radius-2xl); padding:2.5rem; }
+.nl__form h3 { color:#fff; font-size:1.25rem; margin-bottom:.35rem; }
+.nl__form > p { color:rgba(255,255,255,.7); font-size:.875rem; margin-bottom:1.5rem; }
+.nl__input-row { display:flex; gap:.5rem; margin-bottom:.75rem; }
+.nl__input-row input {
+  flex:1; background:rgba(255,255,255,.9); border:none; color:var(--text-1);
+  border-radius:var(--radius-md); padding:.85rem 1rem; font-size:.95rem;
+}
+.nl__input-row input:focus { box-shadow:0 0 0 3px rgba(255,107,53,.4); outline:none; }
+.nl__privacy { font-size:.75rem; color:rgba(255,255,255,.5); margin:0; }
+
+/* Success */
+.nl__success { text-align:center; padding:2rem 1rem; }
+.nl__success-icon {
+  width:60px; height:60px; border-radius:50%; background:var(--success);
+  color:#fff; display:flex; align-items:center; justify-content:center;
+  font-size:1.75rem; margin:0 auto 1rem; line-height:1;
+}
+.nl__success h3 { color:#fff; margin-bottom:.5rem; }
+.nl__success p  { color:rgba(255,255,255,.75); font-size:.9rem; margin:0; }
+
+@media(max-width:900px) {
+  .nl__inner { grid-template-columns:1fr; gap:2.5rem; }
+  .nl__text h2 { font-size:1.75rem; }
+}
+@media(max-width:480px) {
+  .nl { padding:3rem 0; margin:2.5rem 0; }
+  .nl__form-wrap { padding:1.75rem; }
+  .nl__input-row { flex-direction:column; }
+  .nl__input-row .btn { width:100%; padding:1rem !important; }
+}

@@ -1,0 +1,14 @@
+.stt {
+  position: fixed; bottom: 2rem; right: 2rem; z-index: var(--z-overlay);
+  width: 48px; height: 48px; border-radius: var(--radius-full); border: none; cursor: pointer;
+  background: linear-gradient(135deg,var(--primary),var(--primary-mid));
+  color: #fff; font-size: 1.25rem; font-weight: 700; line-height: 1;
+  box-shadow: 0 4px 16px rgba(0,102,204,.4);
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; transform: translateY(16px) scale(.8); pointer-events: none;
+  transition: opacity .3s ease, transform .3s cubic-bezier(.34,1.56,.64,1), box-shadow .3s ease;
+}
+.stt--visible { opacity: 1; transform: translateY(0) scale(1); pointer-events: auto; }
+.stt:hover { transform: translateY(-3px) scale(1.08); box-shadow: 0 8px 24px rgba(0,102,204,.5); }
+.stt:active { transform: scale(.95); }
+@media(max-width:480px) { .stt { bottom: 1.25rem; right: 1.25rem; width: 42px; height: 42px; } }
